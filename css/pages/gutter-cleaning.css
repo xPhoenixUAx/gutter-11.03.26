@@ -1,0 +1,14 @@
+body[data-page="gutter-cleaning"] .detail-hero__copy h1 {
+  max-width: 10ch;
+}
+
+body[data-page="gutter-cleaning"] .detail-sidebar {
+  position: sticky;
+  top: 104px;
+}
+
+@media (max-width: 1024px) {
+  body[data-page="gutter-cleaning"] .detail-sidebar {
+    position: static;
+  }
+}

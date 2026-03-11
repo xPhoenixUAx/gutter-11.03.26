@@ -1,0 +1,60 @@
+body[data-page="home"] .hero {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)),
+    url("../../img/home/hero-bg.jpg") center/cover no-repeat;
+}
+
+body[data-page="home"] .hero-copy h1 {
+  max-width: 11ch;
+}
+
+body[data-page="home"] .home-steps-layout {
+  align-items: start;
+}
+
+body[data-page="home"] .home-steps-content {
+  display: grid;
+}
+
+body[data-page="home"] .home-steps-grid {
+  grid-template-columns: 1fr;
+}
+
+body[data-page="home"] .home-steps-grid .step-card {
+  padding: 1rem 1.05rem;
+  box-shadow: 0 10px 24px rgba(18, 20, 16, 0.05);
+}
+
+body[data-page="home"] .home-steps-grid .step-index {
+  margin-bottom: 1rem;
+  font-size: 0.82rem;
+}
+
+body[data-page="home"] .home-steps-grid h3 {
+  font-size: 1.05rem;
+}
+
+body[data-page="home"] .home-steps-grid p {
+  color: var(--color-text-soft);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+body[data-page="home"] .hero-panel {
+  position: sticky;
+  top: 104px;
+}
+
+body[data-page="home"] .metric-card {
+  min-height: 160px;
+}
+
+@media (max-width: 1024px) {
+  body[data-page="home"] .hero-panel {
+    position: static;
+  }
+
+  body[data-page="home"] .home-steps-layout {
+    grid-template-columns: 1fr;
+  }
+}

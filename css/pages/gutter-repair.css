@@ -1,0 +1,14 @@
+body[data-page="gutter-repair"] .detail-hero__copy h1 {
+  max-width: 9ch;
+}
+
+body[data-page="gutter-repair"] .detail-sidebar {
+  position: sticky;
+  top: 104px;
+}
+
+@media (max-width: 1024px) {
+  body[data-page="gutter-repair"] .detail-sidebar {
+    position: static;
+  }
+}

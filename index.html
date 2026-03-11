@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare quotes from verified gutter professionals across the USA through a fast, secure matching platform.">
+  <title>GutterMatch USA | Compare Local Gutter Pros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/bundle.css">
+  <link rel="icon" type="image/svg+xml" href="img/brand/logo-mark.svg">
+</head>
+<body data-page="home">
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="container header-bar">
+        <a class="brand" href="index.html" aria-label="GutterMatch USA home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <strong>GutterMatch</strong>
+            <span>USA</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <div class="desktop-dropdown" data-desktop-dropdown>
+            <button class="desktop-dropdown__toggle" type="button" aria-expanded="false" data-dropdown-toggle>
+              Services
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="desktop-dropdown__menu">
+              <a href="services.html">All Services</a>
+              <a href="gutter-cleaning.html">Gutter Cleaning</a>
+              <a href="gutter-repair.html">Gutter Repair</a>
+              <a href="gutter-installation.html">Gutter Installation</a>
+              <a href="gutter-guards.html">Gutter Guards</a>
+            </div>
+          </div>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="header-phone desktop-only" href="tel:18005550147" aria-label="Call 800-555-0147">
+            <i data-lucide="phone"></i>
+            <span>800-555-0147</span>
+          </a>
+          <a class="button button-secondary desktop-only" href="#match-form">Request Quotes</a>
+          <a class="phone-quick" href="tel:18005550147" aria-label="Call 800-555-0147">
+            <i data-lucide="phone"></i>
+          </a>
+          <button class="menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+            <span>Menu</span>
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="mobile-menu" id="mobile-menu" aria-hidden="true" data-mobile-menu>
+      <div class="mobile-menu__inner">
+        <div class="mobile-menu__top">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <strong>GutterMatch</strong>
+              <span>USA</span>
+            </span>
+          </a>
+          <button class="menu-close" type="button" data-menu-close aria-label="Close menu">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+        <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+          <div class="mobile-dropdown" data-mobile-dropdown>
+            <button class="mobile-dropdown__toggle" type="button" aria-expanded="false" data-mobile-dropdown-toggle>
+              <span>Services</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="mobile-dropdown__menu">
+              <a href="services.html">All Services</a>
+              <a href="gutter-cleaning.html">Gutter Cleaning</a>
+              <a href="gutter-repair.html">Gutter Repair</a>
+              <a href="gutter-installation.html">Gutter Installation</a>
+              <a href="gutter-guards.html">Gutter Guards</a>
+            </div>
+          </div>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="cookie-policy.html">Cookie Policy</a>
+        </nav>
+        <div class="mobile-menu__footer">
+          <p>Find pros near you. Compare quotes from verified experts in minutes.</p>
+          <a class="button button-primary" href="#match-form" data-menu-close>Start Matching</a>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow">Gutter services aggregator for homeowners across the USA</p>
+            <h1>Fast matching for top-rated gutter professionals near you.</h1>
+            <p class="hero-lead">
+              Search local availability, compare quotes, and review verified providers from a network of
+              1,000+ companies without chasing multiple contacts.
+            </p>
+            <form class="match-form surface-card" id="match-form" data-match-form>
+              <div class="field-group">
+                <label for="zip-code">ZIP code</label>
+                <input id="zip-code" name="zip" type="text" inputmode="numeric" maxlength="5" placeholder="e.g. 30309" required>
+              </div>
+              <div class="field-group">
+                <label for="service-select">Service</label>
+                <select id="service-select" name="service" required>
+                  <option value="cleaning">Gutter Cleaning</option>
+                  <option value="repair">Gutter Repair</option>
+                  <option value="installation">Gutter Installation</option>
+                  <option value="guards">Gutter Guards</option>
+                </select>
+              </div>
+              <button class="button button-primary" type="submit">Compare Local Quotes</button>
+            </form>
+            <div class="trust-row">
+              <div>
+                <strong>1,000+</strong>
+                <span>local companies</span>
+              </div>
+              <div>
+                <strong>24 states</strong>
+                <span>active coverage</span>
+              </div>
+              <div>
+                <strong>Fast</strong>
+                <span>match flow</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel surface-card" data-reveal>
+            <div class="hero-panel__top">
+              <p class="eyebrow">Live matching preview</p>
+              <span class="status-chip">
+                <i data-lucide="shield-check"></i>
+                Verified experts
+              </span>
+            </div>
+            <div class="results-list" data-match-results>
+              <article class="result-card is-placeholder">
+                <p>Enter a ZIP code and service to preview matching companies.</p>
+              </article>
+            </div>
+            <div class="hero-panel__meta">
+              <div>
+                <span>Average response window</span>
+                <strong>Under 15 minutes</strong>
+              </div>
+              <div>
+                <span>Quote style</span>
+                <strong>Side-by-side comparison</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container page-hero-grid home-steps-layout">
+          <div class="home-steps-content">
+            <div class="section-head" data-reveal>
+              <p class="eyebrow">How it works</p>
+              <h2>A cleaner path from search to quote comparison.</h2>
+              <p>
+                The platform focuses on matching efficiency. Homeowners share basic project details, then review
+                available gutter specialists by service fit, location, and verification status.
+              </p>
+            </div>
+            <div class="steps-grid home-steps-grid">
+              <article class="step-card surface-card" data-reveal>
+                <span class="step-index">01</span>
+                <h3>Share your location</h3>
+                <p>Enter a ZIP code and project type so the system can narrow the search to nearby providers.</p>
+              </article>
+              <article class="step-card surface-card" data-reveal>
+                <span class="step-index">02</span>
+                <h3>Review matched companies</h3>
+                <p>Compare verified experts, service focus, quote speed, and homeowner ratings in one place.</p>
+              </article>
+              <article class="step-card surface-card" data-reveal>
+                <span class="step-index">03</span>
+                <h3>Choose the right fit</h3>
+                <p>Select the provider that aligns with your schedule, budget range, and service needs.</p>
+              </article>
+            </div>
+          </div>
+          <article class="media-visual media-visual--tall surface-card" data-reveal>
+            <img src="img/home/hero-main.jpg" alt="Bright suburban home exterior with visible gutter system and clean roofline.">
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container section-head" data-reveal>
+          <p class="eyebrow">Popular services</p>
+          <h2>Explore the most requested gutter categories.</h2>
+        </div>
+        <div class="container service-card-grid">
+          <article class="service-card surface-card" data-service-card data-reveal>
+            <div class="media-visual media-visual--compact surface-card">
+              <img src="img/gutter-cleaning/cleaning.jpg" alt="Technician cleaning residential gutters on a bright house.">
+            </div>
+            <div class="service-card__icon"><i data-lucide="sparkles"></i></div>
+            <h3>Gutter Cleaning</h3>
+            <p>Seasonal debris removal, downspout clearing, and drainage checks.</p>
+            <a href="gutter-cleaning.html">View details</a>
+          </article>
+          <article class="service-card surface-card" data-service-card data-reveal>
+            <div class="media-visual media-visual--compact surface-card">
+              <img src="img/gutter-repair/repair.jpg" alt="Close-up of gutter repair with bracket adjustment and seam work.">
+            </div>
+            <div class="service-card__icon"><i data-lucide="wrench"></i></div>
+            <h3>Gutter Repair</h3>
+            <p>Leak sealing, slope correction, section replacement, and bracket resets.</p>
+            <a href="gutter-repair.html">See repair options</a>
+          </article>
+          <article class="service-card surface-card" data-service-card data-reveal>
+            <div class="media-visual media-visual--compact surface-card">
+              <img src="img/gutter-installation/instalation.jpg" alt="Newly installed gutter system on a bright residential exterior.">
+            </div>
+            <div class="service-card__icon"><i data-lucide="hammer"></i></div>
+            <h3>Installation</h3>
+            <p>New gutter systems for remodels, replacements, and drainage upgrades.</p>
+            <a href="gutter-installation.html">Browse installation</a>
+          </article>
+          <article class="service-card surface-card" data-service-card data-reveal>
+            <div class="media-visual media-visual--compact surface-card">
+              <img src="img/gutter-guards/guard.jpg" alt="Gutter guard system with mesh protection and clean roof edge.">
+            </div>
+            <div class="service-card__icon"><i data-lucide="shield"></i></div>
+            <h3>Guard Protection</h3>
+            <p>Leaf guard comparisons for lower maintenance and stronger water flow control.</p>
+            <a href="gutter-guards.html">Review guard options</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-panel">
+          <div class="split-panel__content" data-reveal>
+            <p class="eyebrow">Trust signals</p>
+            <h2>Built to help homeowners compare with more clarity.</h2>
+            <ul class="check-list">
+              <li><i data-lucide="badge-check"></i> Verified company profiles with service coverage details</li>
+              <li><i data-lucide="scan-search"></i> Quote comparison built around project type and ZIP code</li>
+              <li><i data-lucide="messages-square"></i> Clear, native-English content tailored for the US market</li>
+            </ul>
+          </div>
+          <div class="metrics-grid" data-reveal>
+            <article class="metric-card surface-card">
+              <span>Coverage</span>
+              <strong>Urban, suburban, and regional markets</strong>
+            </article>
+            <article class="metric-card surface-card">
+              <span>Matching speed</span>
+              <strong>Quick quote routing for high-intent leads</strong>
+            </article>
+            <article class="metric-card surface-card">
+              <span>Service mix</span>
+              <strong>Cleaning, repair, installation, protection</strong>
+            </article>
+            <article class="metric-card surface-card">
+              <span>User focus</span>
+              <strong>Homeowners comparing local specialists</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <strong>GutterMatch</strong>
+              <span>USA</span>
+            </span>
+          </a>
+          <p class="footer-copy">
+            A secure matching platform connecting homeowners with local gutter professionals.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <div class="footer-links-group">
+            <p class="footer-title">Quick Links</p>
+            <div class="footer-links">
+              <a href="services.html">Services</a>
+              <a href="about.html">About Us</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+          <div class="footer-links-group">
+            <p class="footer-title">Legal Pages</p>
+            <div class="footer-links">
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="terms.html">Terms of Service</a>
+              <a href="cookie-policy.html">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-meta">
+        <div class="footer-operator" aria-label="Website operator">
+          <p class="footer-operator__label">Website Operator</p>
+          <p>SHOPCANARY s.r.o.</p>
+          <p>Rybna 716/24, Stare Mesto, 110 00 Praha 1, Czech Republic</p>
+          <p>Company Registration No.: C 398373, Municipal Court in Prague</p>
+        </div>
+        <div class="footer-disclaimer">
+          <p class="footer-disclaimer__label">Disclaimer</p>
+          <p>
+            This site is a free service to assist homeowners in connecting with local service providers. All contractors/providers are independent and this site does not warrant or guarantee any work performed. It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
